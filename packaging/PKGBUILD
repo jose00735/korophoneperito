@@ -1,15 +1,14 @@
 # Built by ../make-arch-package.sh from this folder as it is.
 pkgname=korophoneperito
 pkgver=0.2.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Peritaje de un iPhone 15 Pro Max usado antes de comprarlo'
 arch=(x86_64)
 license=(MIT)
-depends=(libimobiledevice libplist usbmuxd curl xdg-user-dirs xdg-utils systemd fontconfig freetype2 libglvnd wayland libxkbcommon zlib expat glibc libgcc libstdc++ hicolor-icon-theme)
-makedepends=(cargo clang lld)
+depends=(koroservo libimobiledevice libplist usbmuxd curl xdg-user-dirs xdg-utils systemd fontconfig freetype2 libglvnd wayland libxkbcommon zlib expat glibc libgcc libstdc++ hicolor-icon-theme)
+makedepends=(cargo)
 optdepends=('inter-font: las letras de la ventana' 'plasma-workspace: copiar el IMEI al portapapeles')
 checkdepends=(python)
-# Link-time optimisation breaks the C parts of Servo.
 options=(!lto !debug)
 _repo=$(realpath "$startdir/..")
 build() { cd "$_repo"; cargo build --release --locked --workspace; install -m755 target/release/korophoneperito-ventana "$srcdir/ventana"; install -m755 target/release/korophoneperito "$srcdir/korophoneperito"; }

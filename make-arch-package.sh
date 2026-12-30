@@ -9,7 +9,9 @@ command -v makepkg >/dev/null || { echo "This needs Arch Linux (makepkg)" >&2; e
 # Not in this folder: a disk of Windows cannot keep the permissions of the files
 export PKGDEST="$PWD/dist" BUILDDIR="${BUILDDIR:-${XDG_CACHE_HOME:-$HOME/.cache}/korophoneperito-package}"
 mkdir -p "$PKGDEST" "$BUILDDIR"
-(cd packaging && makepkg -fsC)
+# The engine of the window, shared with other programs: only built if this computer does not have it
+packaging/koroservo.sh
+(cd packaging && makepkg -fsC${KOROSERVO_LIB:+d})
 f="$(cd packaging && makepkg --packagelist)"
 [ -f "$f" ] || { echo "The package was not built" >&2; exit 1; }
 echo "Package: $f"

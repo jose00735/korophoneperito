@@ -206,7 +206,6 @@ fn main() -> Result<(), Box<dyn Error>> {
         println!("korophoneperito {}", env!("CARGO_PKG_VERSION"));
         return Ok(());
     }
-    let _ = rustls::crypto::aws_lc_rs::default_provider().install_default();
     let events = EventLoop::<Event>::with_user_event().build()?;
     // Para las pruebas: un archivo con líneas «segundo javascript». El reloj arranca cuando el archivo aparece.
     if let Some(file) = std::env::var_os("KOROPERITO_GUION") {
