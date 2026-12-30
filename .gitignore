@@ -1,0 +1,6 @@
+target
+dist
+packaging/src
+packaging/pkg
+# Los iconos de Apple se quedan en este computador
+*.icns

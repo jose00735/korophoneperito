@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=korophoneperito
+GenericName=Peritaje de iPhone
+Comment=Revisa un iPhone 15 Pro Max usado antes de comprarlo
+Exec=korophoneperito-ventana
+Icon=korophoneperito
+StartupWMClass=korophoneperito
+Categories=Utility;
+Keywords=iphone;imei;peritaje;usado;

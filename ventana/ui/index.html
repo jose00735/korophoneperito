@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>korophoneperito</title><link rel="stylesheet" href="/estilo.css"></head>
+<body>
+<header>
+  <button id="releer" class="redondo" title="Revisar otra vez el iPhone" aria-label="Revisar otra vez el iPhone"><i></i></button>
+  <div id="lcd" role="status"><b id="lcd1">korophoneperito</b><span id="lcd2">Abriendo…</span><div id="barra" hidden><i></i></div></div>
+  <button id="reporte" class="metal">Lanzar reporte</button>
+</header>
+<div id="medio">
+  <nav id="lado" aria-label="Dispositivos y peritajes">
+    <h2>Dispositivos</h2><div id="dispositivos"></div>
+    <h2>Peritajes</h2><div id="guardados"></div>
+    <button id="carpeta" class="metal chico"><img src="/arte/carpeta" alt="">Mostrar carpeta</button>
+  </nav>
+  <main>
+    <p id="aviso" role="alert" hidden></p>
+    <section id="espera"><img id="dibujo" src="/cable.svg" alt=""><h1 id="espera1"></h1><p id="espera2"></p></section>
+    <div id="abierto" hidden>
+      <div id="tabs" role="tablist">
+        <button role="tab" data-tab="resumen">Resumen</button><button role="tab" data-tab="comprobar">Comprobar</button><button role="tab" data-tab="detalles">Detalles</button><button role="tab" data-tab="precio">Precio</button>
+      </div>
+      <section id="p-resumen">
+        <div class="caja ficha"><img src="/iphone.svg" alt=""><div><h1 id="nombre"></h1><dl id="datos"></dl></div></div>
+        <div class="caja" id="veredicto"><h2 id="titular"></h2><p id="motivo"></p><button id="seguir" class="metal azul"></button></div>
+        <div class="caja" id="hallado"><h2>Lo que hay que mirar</h2><ul id="malos"></ul></div>
+      </section>
+      <section id="p-comprobar" hidden>
+        <div id="indice"></div>
+        <div id="pregunta"><p id="donde"></p><h1 id="que"></h1><p id="como"><img id="ajustes" src="/arte/engrane" alt=""><span id="como1"></span></p><p id="pista"></p><div id="ayudas"></div><div id="opciones"></div>
+          <div class="pie"><button id="antes" class="metal">Anterior</button><button id="quitar" class="metal">Quitar respuesta</button><button id="despues" class="metal azul">Siguiente</button></div></div>
+      </section>
+      <section id="p-detalles" hidden>
+        <div class="filtros"><button data-filtro="todo">Todo</button><button data-filtro="malo">Problemas</button><button data-filtro="falta">Sin comprobar</button></div>
+        <table><thead><tr><th>Estado<th>Comprobación<th>Resultado<th>Origen</thead><tbody id="filas"></tbody></table>
+      </section>
+      <section id="p-precio" hidden>
+        <form class="caja" id="precios"><h2>Precios</h2>
+          <label>Uno igual, de la misma capacidad y en buen estado<input id="mercado" inputmode="numeric" placeholder="2.800.000"></label>
+          <label>Lo que pide el vendedor<input id="pedido" inputmode="numeric" placeholder="2.500.000"></label>
+          <label class="corto">Moneda<input id="moneda" maxlength="4"></label>
+          <button class="metal azul">Aplicar</button><p id="mal" role="alert"></p></form>
+        <div class="caja"><h2>Cuentas</h2><dl id="cuentas"></dl></div>
+        <div class="caja"><h2>De dónde sale la rebaja</h2><table id="rebajas"></table><ul id="notas"></ul></div>
+      </section>
+    </div>
+  </main>
+</div>
+<footer id="valor" hidden><div id="tubo"><i class="seguro"></i><i class="duda"></i><i class="perdido"></i></div><div id="leyenda"></div></footer>
+<script src="/app.js"></script>
+</body></html>

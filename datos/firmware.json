@@ -1,0 +1,330 @@
+{
+ "iphone": "iPhone16,2",
+ "actualizado": "2026-12-30",
+ "versiones": [
+  {
+   "version": "27.3.1",
+   "build": "24C101",
+   "firmado": true,
+   "fecha": "2026-12-21"
+  },
+  {
+   "version": "27.3",
+   "build": "24C69",
+   "firmado": true,
+   "fecha": "2026-12-14"
+  },
+  {
+   "version": "27.2.1",
+   "build": "24B156",
+   "firmado": false,
+   "fecha": "2026-11-09"
+  },
+  {
+   "version": "27.2",
+   "build": "24B119",
+   "firmado": false,
+   "fecha": "2026-10-26"
+  },
+  {
+   "version": "27.0.1",
+   "build": "24A446",
+   "firmado": false,
+   "fecha": "2026-09-28"
+  },
+  {
+   "version": "27.0",
+   "build": "24A437",
+   "firmado": false,
+   "fecha": "2026-09-14"
+  },
+  {
+   "version": "26.6.2",
+   "build": "23G90",
+   "firmado": false,
+   "fecha": "2026-09-08"
+  },
+  {
+   "version": "26.6.1",
+   "build": "23G83",
+   "firmado": false,
+   "fecha": "2026-08-17"
+  },
+  {
+   "version": "26.6",
+   "build": "23G71",
+   "firmado": false,
+   "fecha": "2026-07-27"
+  },
+  {
+   "version": "26.5.2",
+   "build": "23F84",
+   "firmado": false,
+   "fecha": "2026-06-29"
+  },
+  {
+   "version": "26.5",
+   "build": "23F77",
+   "firmado": false,
+   "fecha": "2026-05-11"
+  },
+  {
+   "version": "26.4.2",
+   "build": "23E261",
+   "firmado": false,
+   "fecha": "2026-04-22"
+  },
+  {
+   "version": "26.4.1",
+   "build": "23E254",
+   "firmado": false,
+   "fecha": "2026-04-08"
+  },
+  {
+   "version": "26.4",
+   "build": "23E246",
+   "firmado": false,
+   "fecha": "2026-03-24"
+  },
+  {
+   "version": "26.3.1",
+   "build": "23D8133",
+   "firmado": false,
+   "fecha": "2026-03-04"
+  },
+  {
+   "version": "26.3",
+   "build": "23D127",
+   "firmado": false,
+   "fecha": "2026-02-11"
+  },
+  {
+   "version": "26.2.1",
+   "build": "23C71",
+   "firmado": false,
+   "fecha": "2026-01-26"
+  },
+  {
+   "version": "26.2",
+   "build": "23C55",
+   "firmado": false,
+   "fecha": "2025-12-13"
+  },
+  {
+   "version": "26.1",
+   "build": "23B85",
+   "firmado": false,
+   "fecha": "2025-11-03"
+  },
+  {
+   "version": "26.0.1",
+   "build": "23A355",
+   "firmado": false,
+   "fecha": "2025-09-29"
+  },
+  {
+   "version": "26.0",
+   "build": "23A341",
+   "firmado": false,
+   "fecha": "2025-09-15"
+  },
+  {
+   "version": "18.6.2",
+   "build": "22G100",
+   "firmado": false,
+   "fecha": "2025-08-20"
+  },
+  {
+   "version": "18.6.1",
+   "build": "22G90",
+   "firmado": false,
+   "fecha": "2025-08-14"
+  },
+  {
+   "version": "18.6",
+   "build": "22G86",
+   "firmado": false,
+   "fecha": "2025-07-29"
+  },
+  {
+   "version": "18.5",
+   "build": "22F76",
+   "firmado": false,
+   "fecha": "2025-05-12"
+  },
+  {
+   "version": "18.4.1",
+   "build": "22E252",
+   "firmado": false,
+   "fecha": "2025-04-16"
+  },
+  {
+   "version": "18.4",
+   "build": "22E240",
+   "firmado": false,
+   "fecha": "2025-03-31"
+  },
+  {
+   "version": "18.3.2",
+   "build": "22D82",
+   "firmado": false,
+   "fecha": "2025-03-11"
+  },
+  {
+   "version": "18.3.1",
+   "build": "22D72",
+   "firmado": false,
+   "fecha": "2025-02-10"
+  },
+  {
+   "version": "18.3",
+   "build": "22D63",
+   "firmado": false,
+   "fecha": "2025-01-27"
+  },
+  {
+   "version": "18.2.1",
+   "build": "22C161",
+   "firmado": false,
+   "fecha": "2025-01-06"
+  },
+  {
+   "version": "18.2",
+   "build": "22C152",
+   "firmado": false,
+   "fecha": "2024-12-11"
+  },
+  {
+   "version": "18.1.1",
+   "build": "22B91",
+   "firmado": false,
+   "fecha": "2024-11-19"
+  },
+  {
+   "version": "18.1",
+   "build": "22B83",
+   "firmado": false,
+   "fecha": "2024-10-28"
+  },
+  {
+   "version": "18.0.1",
+   "build": "22A3370",
+   "firmado": false,
+   "fecha": "2024-10-03"
+  },
+  {
+   "version": "18.0",
+   "build": "22A3354",
+   "firmado": false,
+   "fecha": "2024-09-16"
+  },
+  {
+   "version": "17.7",
+   "build": "21H16",
+   "firmado": false,
+   "fecha": "2024-09-16"
+  },
+  {
+   "version": "17.6.1",
+   "build": "21G101",
+   "firmado": false,
+   "fecha": "2024-08-19"
+  },
+  {
+   "version": "17.6.1",
+   "build": "21G93",
+   "firmado": false,
+   "fecha": "2024-08-07"
+  },
+  {
+   "version": "17.6",
+   "build": "21G80",
+   "firmado": false,
+   "fecha": "2024-07-29"
+  },
+  {
+   "version": "17.5.1",
+   "build": "21F90",
+   "firmado": false,
+   "fecha": "2024-05-20"
+  },
+  {
+   "version": "17.5",
+   "build": "21F79",
+   "firmado": false,
+   "fecha": "2024-05-13"
+  },
+  {
+   "version": "17.4.1",
+   "build": "21E237",
+   "firmado": false,
+   "fecha": "2024-03-27"
+  },
+  {
+   "version": "17.4.1",
+   "build": "21E236",
+   "firmado": false,
+   "fecha": "2024-03-21"
+  },
+  {
+   "version": "17.4",
+   "build": "21E219",
+   "firmado": false,
+   "fecha": "2024-03-05"
+  },
+  {
+   "version": "17.3.1",
+   "build": "21D61",
+   "firmado": false,
+   "fecha": "2024-02-08"
+  },
+  {
+   "version": "17.3",
+   "build": "21D50",
+   "firmado": false,
+   "fecha": "2024-01-22"
+  },
+  {
+   "version": "17.2.1",
+   "build": "21C66",
+   "firmado": false,
+   "fecha": "2023-12-19"
+  },
+  {
+   "version": "17.2",
+   "build": "21C62",
+   "firmado": false,
+   "fecha": "2023-12-11"
+  },
+  {
+   "version": "17.1.2",
+   "build": "21B101",
+   "firmado": false,
+   "fecha": "2023-11-30"
+  },
+  {
+   "version": "17.1.1",
+   "build": "21B91",
+   "firmado": false,
+   "fecha": "2023-11-08"
+  },
+  {
+   "version": "17.1",
+   "build": "21B80",
+   "firmado": false,
+   "fecha": "2023-10-25"
+  },
+  {
+   "version": "17.0.3",
+   "build": "21A360",
+   "firmado": false,
+   "fecha": "2023-10-04"
+  },
+  {
+   "version": "17.0.2",
+   "build": "21A350",
+   "firmado": false,
+   "fecha": "2023-09-21"
+  }
+ ]
+}
